@@ -1,7 +1,7 @@
 # Hello, I'm Cecilia
 <a href="https://linkedin.com/in/ceciliaprofile"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-Hello, I'm Cecilia Guzman, a Master's in Informatics student at the University of Texas Rio Grande Valley. I'm passionate about cybersecurity, networking, databases, and technology solutions. My repositories include projects involving Python, Wireshark, network security, database systems, and hands-on cybersecurity labs as I prepare for a career in IT and cybersecurity..
+Hi, I'm Cecilia! I'm a recent Master of Science in Informatics graduate from the University of Texas Rio Grande Valley with interests in software development, cybersecurity, database systems, and information technology.
 
 ## Objective
 
