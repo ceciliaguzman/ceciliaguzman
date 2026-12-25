@@ -8,7 +8,7 @@ Hi, I'm Cecilia! I'm a recent Master of Science in Informatics graduate from the
 Seeking an entry-level IT position to apply technical problem-solving, cybersecurity, networking, and information systems knowledge while gaining hands-on experience and contributing to secure and efficient technology operations.
 
 ## Education
-**The University of Texas Rio Grande Valley (UTRGV)** — M.S. Informatics (Expected December 2026)  
+**The University of Texas Rio Grande Valley (UTRGV)** — M.S. Informatics (December 2026)  
  
 **B.I.S., Interdisciplinary Studies (Bilingual Education), Magna Cum Laude (Dec 2022)**
 
