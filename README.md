@@ -5,7 +5,7 @@ Hi, I'm Cecilia! I'm a recent Master of Science in Informatics graduate from the
 
 ## Objective
 
-Seeking an entry-level IT position to apply technical problem-solving, cybersecurity, networking, and information systems knowledge while gaining hands-on experience and contributing to secure and efficient technology operations.
+Seeking an entry-level technology position where I can apply my knowledge of software development, database management, data analysis, cybersecurity, and information systems. Eager to contribute to innovative technology solutions while expanding my technical skills and gaining professional experience.
 
 ## Education
 **The University of Texas Rio Grande Valley (UTRGV)** — M.S. Informatics (December 2026)  
